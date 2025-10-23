@@ -1,0 +1,7 @@
+/var/www/html/A2/ioc-simple/src/main/java/com/demo/dao/DaoImplV2.java
+/var/www/html/A2/ioc-simple/src/main/java/com/demo/service/CalculationServiceImpl.java
+/var/www/html/A2/ioc-simple/src/main/java/com/demo/app/DynamicApp.java
+/var/www/html/A2/ioc-simple/src/main/java/com/demo/dao/IDao.java
+/var/www/html/A2/ioc-simple/src/main/java/com/demo/app/StaticApp.java
+/var/www/html/A2/ioc-simple/src/main/java/com/demo/service/ICalculationService.java
+/var/www/html/A2/ioc-simple/src/main/java/com/demo/dao/DaoImpl.java

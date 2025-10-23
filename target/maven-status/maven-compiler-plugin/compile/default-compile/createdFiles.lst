@@ -1,0 +1,7 @@
+com/demo/app/StaticApp.class
+com/demo/dao/IDao.class
+com/demo/app/DynamicApp.class
+com/demo/dao/DaoImplV2.class
+com/demo/service/ICalculationService.class
+com/demo/dao/DaoImpl.class
+com/demo/service/CalculationServiceImpl.class
